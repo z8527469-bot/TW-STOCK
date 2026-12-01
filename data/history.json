@@ -211,6 +211,16 @@
             "highest_price": 38.45,
             "return_pct": -6.32,
             "max_return_pct": 24.64
+        },
+        {
+            "name": "雷笛克光學",
+            "pick_date": "2026-12-01",
+            "strategies": "S4_強勢回測網球",
+            "entry_price": 34.05,
+            "current_price": 34.05,
+            "highest_price": 34.05,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
         }
     ],
     "6214.TW": [
@@ -365,6 +375,16 @@
             "highest_price": 62.8,
             "return_pct": -14.08,
             "max_return_pct": 2.78
+        },
+        {
+            "name": "凌群",
+            "pick_date": "2026-12-01",
+            "strategies": "S2_創高動能, ⚡RS創高, 🐳大戶增持(+1.25%)",
+            "entry_price": 65.0,
+            "current_price": 65.0,
+            "highest_price": 65.0,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
         }
     ],
     "2618.TW": [
@@ -435,6 +455,42 @@
             "entry_price": 3560.0,
             "current_price": 3560.0,
             "highest_price": 3560.0,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
+        }
+    ],
+    "2480.TW": [
+        {
+            "name": "敦陽科",
+            "pick_date": "2026-12-01",
+            "strategies": "S4_強勢回測網球, ⚡RS創高",
+            "entry_price": 192.5,
+            "current_price": 192.5,
+            "highest_price": 192.5,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
+        }
+    ],
+    "2597.TW": [
+        {
+            "name": "潤弘",
+            "pick_date": "2026-12-01",
+            "strategies": "S2_創高動能, S4_強勢回測網球, 👑週轉折共振, 🐳大戶增持(+0.64%)",
+            "entry_price": 200.0,
+            "current_price": 200.0,
+            "highest_price": 200.0,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
+        }
+    ],
+    "3029.TW": [
+        {
+            "name": "零壹",
+            "pick_date": "2026-12-01",
+            "strategies": "S4_強勢回測網球, ⚡RS創高",
+            "entry_price": 135.0,
+            "current_price": 135.0,
+            "highest_price": 135.0,
             "return_pct": 0.0,
             "max_return_pct": 0.0
         }
