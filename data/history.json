@@ -177,6 +177,16 @@
             "highest_price": 612.0,
             "return_pct": NaN,
             "max_return_pct": 4.08
+        },
+        {
+            "name": "穩懋",
+            "pick_date": "2026-12-08",
+            "strategies": "S4_強勢回測網球, ⚡RS創高, 🐳大戶增持(+3.76%)",
+            "entry_price": 578.0,
+            "current_price": 578.0,
+            "highest_price": 578.0,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
         }
     ],
     "4903.TWO": [
@@ -501,9 +511,9 @@
             "pick_date": "2026-12-02",
             "strategies": "S2_創高動能, ⚡RS創高, 🐳大戶增持(+2.08%)",
             "entry_price": 38.25,
-            "current_price": NaN,
+            "current_price": 41.5,
             "highest_price": 42.0,
-            "return_pct": NaN,
+            "return_pct": 8.5,
             "max_return_pct": 9.8
         }
     ],
@@ -565,6 +575,66 @@
             "highest_price": 595.0,
             "return_pct": NaN,
             "max_return_pct": 1.19
+        }
+    ],
+    "2049.TW": [
+        {
+            "name": "上銀",
+            "pick_date": "2026-12-08",
+            "strategies": "S3_投信認養, ⚡RS創高",
+            "entry_price": 311.5,
+            "current_price": 311.5,
+            "highest_price": 311.5,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
+        }
+    ],
+    "3285.TWO": [
+        {
+            "name": "微端",
+            "pick_date": "2026-12-08",
+            "strategies": "S4_強勢回測網球, ⚡RS創高, 🐳大戶增持(+1.19%)",
+            "entry_price": 63.5,
+            "current_price": 63.5,
+            "highest_price": 63.5,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
+        }
+    ],
+    "6199.TWO": [
+        {
+            "name": "天品",
+            "pick_date": "2026-12-08",
+            "strategies": "S4_強勢回測網球, ⚡RS創高, 🐳大戶增持(+1.01%)",
+            "entry_price": 181.0,
+            "current_price": 181.0,
+            "highest_price": 181.0,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
+        }
+    ],
+    "6245.TWO": [
+        {
+            "name": "立端",
+            "pick_date": "2026-12-08",
+            "strategies": "S2_創高動能, ⚡RS創高, 🐳大戶增持(+1.07%)",
+            "entry_price": 113.0,
+            "current_price": 113.0,
+            "highest_price": 113.0,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
+        }
+    ],
+    "6285.TW": [
+        {
+            "name": "啟��",
+            "pick_date": "2026-12-08",
+            "strategies": "S3_投信認養, 🐳大戶增持(+0.75%)",
+            "entry_price": 202.0,
+            "current_price": 202.0,
+            "highest_price": 202.0,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
         }
     ]
 }
