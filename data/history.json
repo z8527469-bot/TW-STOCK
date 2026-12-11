@@ -443,6 +443,16 @@
             "highest_price": 85.5,
             "return_pct": NaN,
             "max_return_pct": 4.78
+        },
+        {
+            "name": "撼訊",
+            "pick_date": "2026-12-11",
+            "strategies": "S2_創高動能, S4_強勢回測網球, ⚡RS創高, 🐳大戶增持(+4.36%)",
+            "entry_price": 88.3,
+            "current_price": 88.3,
+            "highest_price": 88.3,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
         }
     ],
     "5013.TWO": [
@@ -595,9 +605,9 @@
             "pick_date": "2026-12-08",
             "strategies": "S4_強勢回測網球, ⚡RS創高, 🐳大戶增持(+1.19%)",
             "entry_price": 63.5,
-            "current_price": 63.5,
+            "current_price": 65.5,
             "highest_price": 63.5,
-            "return_pct": 0.0,
+            "return_pct": 3.15,
             "max_return_pct": 0.0
         }
     ],
@@ -633,6 +643,18 @@
             "entry_price": 202.0,
             "current_price": 202.0,
             "highest_price": 202.0,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
+        }
+    ],
+    "6743.TW": [
+        {
+            "name": "安普新",
+            "pick_date": "2026-12-11",
+            "strategies": "S2_創高動能, ⚡RS創高",
+            "entry_price": 35.15,
+            "current_price": 35.15,
+            "highest_price": 35.15,
             "return_pct": 0.0,
             "max_return_pct": 0.0
         }
