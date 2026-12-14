@@ -243,6 +243,16 @@
             "highest_price": 204.0,
             "return_pct": NaN,
             "max_return_pct": 0.99
+        },
+        {
+            "name": "精誠",
+            "pick_date": "2026-12-14",
+            "strategies": "S4_強勢回測網球, ⚡RS創高, 🐳大戶增持(+0.66%)",
+            "entry_price": 189.0,
+            "current_price": 189.0,
+            "highest_price": 189.0,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
         }
     ],
     "3147.TWO": [
@@ -477,6 +487,16 @@
             "highest_price": 4425.0,
             "return_pct": NaN,
             "max_return_pct": 24.3
+        },
+        {
+            "name": "世芯-KY",
+            "pick_date": "2026-12-14",
+            "strategies": "S3_投信認養, ⚡RS創高",
+            "entry_price": 4040.0,
+            "current_price": 4040.0,
+            "highest_price": 4040.0,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
         }
     ],
     "2480.TW": [
