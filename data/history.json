@@ -271,9 +271,9 @@
             "pick_date": "2026-12-15",
             "strategies": "S2_創高動能, ⚡RS創高, 🐳大戶增持(+0.7%)",
             "entry_price": 324.0,
-            "current_price": 324.0,
+            "current_price": 339.0,
             "highest_price": 324.0,
-            "return_pct": 0.0,
+            "return_pct": 4.63,
             "max_return_pct": 0.0
         }
     ],
@@ -627,6 +627,16 @@
             "highest_price": 311.5,
             "return_pct": 0.0,
             "max_return_pct": 0.0
+        },
+        {
+            "name": "上銀",
+            "pick_date": "2026-12-16",
+            "strategies": "S3_投信認養, 🐳大戶增持(+0.77%)",
+            "entry_price": 292.0,
+            "current_price": 292.0,
+            "highest_price": 292.0,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
         }
     ],
     "3285.TWO": [
@@ -685,6 +695,42 @@
             "entry_price": 35.15,
             "current_price": 35.15,
             "highest_price": 35.15,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
+        }
+    ],
+    "1476.TW": [
+        {
+            "name": "儒鴻",
+            "pick_date": "2026-12-16",
+            "strategies": "S3_投信認養, ⚡RS創高, 🐳大戶增持(+0.12%)",
+            "entry_price": 388.5,
+            "current_price": 388.5,
+            "highest_price": 388.5,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
+        }
+    ],
+    "3044.TW": [
+        {
+            "name": "健鼎",
+            "pick_date": "2026-12-16",
+            "strategies": "S3_投信認養, 🐳大戶增持(+0.05%)",
+            "entry_price": 497.0,
+            "current_price": 497.0,
+            "highest_price": 497.0,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
+        }
+    ],
+    "3653.TW": [
+        {
+            "name": "健策",
+            "pick_date": "2026-12-16",
+            "strategies": "S3_投信認養, 🐳大戶增持(+0.92%)",
+            "entry_price": 5020.0,
+            "current_price": 5020.0,
+            "highest_price": 5020.0,
             "return_pct": 0.0,
             "max_return_pct": 0.0
         }
