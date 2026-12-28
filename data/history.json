@@ -734,5 +734,17 @@
             "return_pct": 0.0,
             "max_return_pct": 0.0
         }
+    ],
+    "5536.TWO": [
+        {
+            "name": "聖暉*",
+            "pick_date": "2026-12-28",
+            "strategies": "S3_投信認養, 🐳大戶增持(+0.13%)",
+            "entry_price": 740.0,
+            "current_price": 740.0,
+            "highest_price": 740.0,
+            "return_pct": 0.0,
+            "max_return_pct": 0.0
+        }
     ]
 }
