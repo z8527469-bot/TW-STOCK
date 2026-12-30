@@ -42,9 +42,9 @@
             "strategies": "S1_底部突破, 🐳大戶增持(+0.35%)",
             "entry_price": 293.5,
             "current_price": NaN,
-            "highest_price": 297.0,
+            "highest_price": 306.5,
             "return_pct": NaN,
-            "max_return_pct": 1.19
+            "max_return_pct": 4.43
         }
     ],
     "3374.TWO": [
@@ -66,9 +66,9 @@
             "strategies": "S1_底部突破, ⚡RS創高, 🐳大戶增持(+0.14%)",
             "entry_price": 64.3,
             "current_price": NaN,
-            "highest_price": 65.3,
+            "highest_price": 78.5,
             "return_pct": NaN,
-            "max_return_pct": 1.56
+            "max_return_pct": 22.08
         }
     ],
     "4938.TW": [
@@ -114,9 +114,9 @@
             "strategies": "S4_強勢回測網球, ⚡RS創高, 🐳大戶增持(+0.12%), 🐳大戶增持(+0.13%)",
             "entry_price": 160.0,
             "current_price": NaN,
-            "highest_price": 171.0,
+            "highest_price": 173.0,
             "return_pct": NaN,
-            "max_return_pct": 6.88
+            "max_return_pct": 8.12
         }
     ],
     "2603.TW": [
@@ -183,10 +183,10 @@
             "pick_date": "2026-12-08",
             "strategies": "S4_強勢回測網球, ⚡RS創高, 🐳大戶增持(+3.76%)",
             "entry_price": 578.0,
-            "current_price": 578.0,
-            "highest_price": 578.0,
-            "return_pct": 0.0,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 589.0,
+            "return_pct": NaN,
+            "max_return_pct": 1.9
         }
     ],
     "4903.TWO": [
@@ -240,19 +240,19 @@
             "strategies": "S2_創高動能, ⚡RS創高, 🐳大戶增持(+2.34%)",
             "entry_price": 202.0,
             "current_price": NaN,
-            "highest_price": 204.0,
+            "highest_price": 245.5,
             "return_pct": NaN,
-            "max_return_pct": 0.99
+            "max_return_pct": 21.53
         },
         {
             "name": "精誠",
             "pick_date": "2026-12-14",
             "strategies": "S4_強勢回測網球, ⚡RS創高, 🐳大戶增持(+0.66%)",
             "entry_price": 189.0,
-            "current_price": 189.0,
-            "highest_price": 189.0,
-            "return_pct": 0.0,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 245.5,
+            "return_pct": NaN,
+            "max_return_pct": 29.89
         }
     ],
     "3147.TWO": [
@@ -262,19 +262,19 @@
             "strategies": "S4_強勢回測網球, S6_營收口袋樞紐, ⚡RS創高, 🐳大戶增持(+1.18%)",
             "entry_price": 316.5,
             "current_price": NaN,
-            "highest_price": 362.0,
+            "highest_price": 407.5,
             "return_pct": NaN,
-            "max_return_pct": 14.38
+            "max_return_pct": 28.75
         },
         {
             "name": "大綜",
             "pick_date": "2026-12-15",
             "strategies": "S2_創高動能, ⚡RS創高, 🐳大戶增持(+0.7%)",
             "entry_price": 324.0,
-            "current_price": 339.0,
-            "highest_price": 324.0,
-            "return_pct": 4.63,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 407.5,
+            "return_pct": NaN,
+            "max_return_pct": 25.77
         }
     ],
     "6446.TW": [
@@ -284,9 +284,9 @@
             "strategies": "S3_投信認養, 🐳大戶增持(+0.32%)",
             "entry_price": 1250.0,
             "current_price": NaN,
-            "highest_price": 1410.0,
+            "highest_price": 1475.0,
             "return_pct": NaN,
-            "max_return_pct": 12.8
+            "max_return_pct": 18.0
         }
     ],
     "1477.TW": [
@@ -296,9 +296,9 @@
             "strategies": "S1_底部突破, ⚡RS創高, 🐳大戶增持(+0.19%)",
             "entry_price": 214.5,
             "current_price": NaN,
-            "highest_price": 266.5,
+            "highest_price": 297.5,
             "return_pct": NaN,
-            "max_return_pct": 24.24
+            "max_return_pct": 38.69
         },
         {
             "name": "聚陽",
@@ -306,9 +306,9 @@
             "strategies": "S1_底部突破, 🐳大戶增持(+0.56%)",
             "entry_price": 225.5,
             "current_price": NaN,
-            "highest_price": 266.5,
+            "highest_price": 297.5,
             "return_pct": NaN,
-            "max_return_pct": 18.18
+            "max_return_pct": 31.93
         }
     ],
     "1802.TW": [
@@ -342,9 +342,9 @@
             "strategies": "S1_底部突破, 🐳大戶增持(+0.5%)",
             "entry_price": 28.25,
             "current_price": NaN,
-            "highest_price": 31.45,
+            "highest_price": 59.4,
             "return_pct": NaN,
-            "max_return_pct": 11.33
+            "max_return_pct": 110.27
         }
     ],
     "6112.TW": [
@@ -402,9 +402,9 @@
             "strategies": "S2_創高動能, ⚡RS創高, 🐳大戶增持(+0.72%)",
             "entry_price": 61.1,
             "current_price": NaN,
-            "highest_price": 67.0,
+            "highest_price": 67.5,
             "return_pct": NaN,
-            "max_return_pct": 9.66
+            "max_return_pct": 10.47
         },
         {
             "name": "凌群",
@@ -412,9 +412,9 @@
             "strategies": "S2_創高動能, ⚡RS創高, 🐳大戶增持(+1.25%)",
             "entry_price": 65.0,
             "current_price": NaN,
-            "highest_price": 67.0,
+            "highest_price": 67.5,
             "return_pct": NaN,
-            "max_return_pct": 3.08
+            "max_return_pct": 3.85
         }
     ],
     "2618.TW": [
@@ -436,9 +436,9 @@
             "strategies": "S1_底部突破, ⚡RS創高, 🐳大戶增持(+0.23%)",
             "entry_price": 50.2,
             "current_price": NaN,
-            "highest_price": 50.2,
+            "highest_price": 50.5,
             "return_pct": NaN,
-            "max_return_pct": 0.0
+            "max_return_pct": 0.6
         }
     ],
     "4916.TW": [
@@ -460,18 +460,18 @@
             "strategies": "S2_創高動能, ⚡RS創高",
             "entry_price": 81.6,
             "current_price": NaN,
-            "highest_price": 85.5,
+            "highest_price": 87.7,
             "return_pct": NaN,
-            "max_return_pct": 4.78
+            "max_return_pct": 7.48
         },
         {
             "name": "撼訊",
             "pick_date": "2026-12-11",
             "strategies": "S2_創高動能, S4_強勢回測網球, ⚡RS創高, 🐳大戶增持(+4.36%)",
             "entry_price": 88.3,
-            "current_price": 88.3,
+            "current_price": NaN,
             "highest_price": 88.3,
-            "return_pct": 0.0,
+            "return_pct": NaN,
             "max_return_pct": 0.0
         }
     ],
@@ -494,19 +494,19 @@
             "strategies": "S3_投信認養, ⚡RS創高, 🐳大戶增持(+1.03%)",
             "entry_price": 3560.0,
             "current_price": NaN,
-            "highest_price": 4425.0,
+            "highest_price": 4675.0,
             "return_pct": NaN,
-            "max_return_pct": 24.3
+            "max_return_pct": 31.32
         },
         {
             "name": "世芯-KY",
             "pick_date": "2026-12-14",
             "strategies": "S3_投信認養, ⚡RS創高",
             "entry_price": 4040.0,
-            "current_price": 4040.0,
-            "highest_price": 4040.0,
-            "return_pct": 0.0,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 4675.0,
+            "return_pct": NaN,
+            "max_return_pct": 15.72
         }
     ],
     "2480.TW": [
@@ -516,9 +516,9 @@
             "strategies": "S4_強勢回測網球, ⚡RS創高",
             "entry_price": 192.5,
             "current_price": NaN,
-            "highest_price": 195.5,
+            "highest_price": 214.0,
             "return_pct": NaN,
-            "max_return_pct": 1.56
+            "max_return_pct": 11.17
         }
     ],
     "2597.TW": [
@@ -528,9 +528,9 @@
             "strategies": "S2_創高動能, S4_強勢回測網球, 👑週轉折共振, 🐳大戶增持(+0.64%)",
             "entry_price": 200.0,
             "current_price": NaN,
-            "highest_price": 201.5,
+            "highest_price": 203.5,
             "return_pct": NaN,
-            "max_return_pct": 0.75
+            "max_return_pct": 1.75
         }
     ],
     "3029.TW": [
@@ -540,9 +540,9 @@
             "strategies": "S4_強勢回測網球, ⚡RS創高",
             "entry_price": 135.0,
             "current_price": NaN,
-            "highest_price": 140.0,
+            "highest_price": 177.5,
             "return_pct": NaN,
-            "max_return_pct": 3.7
+            "max_return_pct": 31.48
         }
     ],
     "6140.TWO": [
@@ -551,9 +551,9 @@
             "pick_date": "2026-12-02",
             "strategies": "S2_創高動能, ⚡RS創高, 🐳大戶增持(+2.08%)",
             "entry_price": 38.25,
-            "current_price": 41.5,
+            "current_price": NaN,
             "highest_price": 42.0,
-            "return_pct": 8.5,
+            "return_pct": NaN,
             "max_return_pct": 9.8
         }
     ],
@@ -576,9 +576,9 @@
             "strategies": "S3_投信認養, 🐳大戶增持(+0.18%)",
             "entry_price": 230.0,
             "current_price": NaN,
-            "highest_price": 230.0,
+            "highest_price": 236.5,
             "return_pct": NaN,
-            "max_return_pct": 0.0
+            "max_return_pct": 2.83
         }
     ],
     "2395.TW": [
@@ -588,9 +588,9 @@
             "strategies": "S3_投信認養, ⚡RS創高, 👑週轉折共振, 🐳大戶增持(+0.12%)",
             "entry_price": 638.0,
             "current_price": NaN,
-            "highest_price": 642.0,
+            "highest_price": 855.0,
             "return_pct": NaN,
-            "max_return_pct": 0.63
+            "max_return_pct": 34.01
         }
     ],
     "3264.TWO": [
@@ -623,20 +623,20 @@
             "pick_date": "2026-12-08",
             "strategies": "S3_投信認養, ⚡RS創高",
             "entry_price": 311.5,
-            "current_price": 311.5,
-            "highest_price": 311.5,
-            "return_pct": 0.0,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 412.0,
+            "return_pct": NaN,
+            "max_return_pct": 32.26
         },
         {
             "name": "上銀",
             "pick_date": "2026-12-16",
             "strategies": "S3_投信認養, 🐳大戶增持(+0.77%)",
             "entry_price": 292.0,
-            "current_price": 292.0,
-            "highest_price": 292.0,
-            "return_pct": 0.0,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 412.0,
+            "return_pct": NaN,
+            "max_return_pct": 41.1
         }
     ],
     "3285.TWO": [
@@ -645,9 +645,9 @@
             "pick_date": "2026-12-08",
             "strategies": "S4_強勢回測網球, ⚡RS創高, 🐳大戶增持(+1.19%)",
             "entry_price": 63.5,
-            "current_price": 65.5,
+            "current_price": NaN,
             "highest_price": 63.5,
-            "return_pct": 3.15,
+            "return_pct": NaN,
             "max_return_pct": 0.0
         }
     ],
@@ -657,10 +657,10 @@
             "pick_date": "2026-12-08",
             "strategies": "S4_強勢回測網球, ⚡RS創高, 🐳大戶增持(+1.01%)",
             "entry_price": 181.0,
-            "current_price": 181.0,
-            "highest_price": 181.0,
-            "return_pct": 0.0,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 192.5,
+            "return_pct": NaN,
+            "max_return_pct": 6.35
         }
     ],
     "6245.TWO": [
@@ -669,10 +669,10 @@
             "pick_date": "2026-12-08",
             "strategies": "S2_創高動能, ⚡RS創高, 🐳大戶增持(+1.07%)",
             "entry_price": 113.0,
-            "current_price": 113.0,
-            "highest_price": 113.0,
-            "return_pct": 0.0,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 171.5,
+            "return_pct": NaN,
+            "max_return_pct": 51.77
         }
     ],
     "6285.TW": [
@@ -681,10 +681,10 @@
             "pick_date": "2026-12-08",
             "strategies": "S3_投信認養, 🐳大戶增持(+0.75%)",
             "entry_price": 202.0,
-            "current_price": 202.0,
-            "highest_price": 202.0,
-            "return_pct": 0.0,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 291.0,
+            "return_pct": NaN,
+            "max_return_pct": 44.06
         }
     ],
     "6743.TW": [
@@ -693,10 +693,10 @@
             "pick_date": "2026-12-11",
             "strategies": "S2_創高動能, ⚡RS創高",
             "entry_price": 35.15,
-            "current_price": 35.15,
-            "highest_price": 35.15,
-            "return_pct": 0.0,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 36.0,
+            "return_pct": NaN,
+            "max_return_pct": 2.42
         }
     ],
     "1476.TW": [
@@ -705,10 +705,10 @@
             "pick_date": "2026-12-16",
             "strategies": "S3_投信認養, ⚡RS創高, 🐳大戶增持(+0.12%)",
             "entry_price": 388.5,
-            "current_price": 388.5,
-            "highest_price": 388.5,
-            "return_pct": 0.0,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 399.0,
+            "return_pct": NaN,
+            "max_return_pct": 2.7
         }
     ],
     "3044.TW": [
@@ -717,10 +717,10 @@
             "pick_date": "2026-12-16",
             "strategies": "S3_投信認養, 🐳大戶增持(+0.05%)",
             "entry_price": 497.0,
-            "current_price": 497.0,
-            "highest_price": 497.0,
-            "return_pct": 0.0,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 510.0,
+            "return_pct": NaN,
+            "max_return_pct": 2.62
         }
     ],
     "3653.TW": [
@@ -729,10 +729,10 @@
             "pick_date": "2026-12-16",
             "strategies": "S3_投信認養, 🐳大戶增持(+0.92%)",
             "entry_price": 5020.0,
-            "current_price": 5020.0,
-            "highest_price": 5020.0,
-            "return_pct": 0.0,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 5575.0,
+            "return_pct": NaN,
+            "max_return_pct": 11.06
         }
     ],
     "5536.TWO": [
@@ -741,10 +741,10 @@
             "pick_date": "2026-12-28",
             "strategies": "S3_投信認養, 🐳大戶增持(+0.13%)",
             "entry_price": 740.0,
-            "current_price": 740.0,
-            "highest_price": 740.0,
-            "return_pct": 0.0,
-            "max_return_pct": 0.0
+            "current_price": NaN,
+            "highest_price": 795.0,
+            "return_pct": NaN,
+            "max_return_pct": 7.43
         }
     ]
 }
